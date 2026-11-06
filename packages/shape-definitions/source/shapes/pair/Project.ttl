@@ -1,0 +1,45 @@
+PREFIX : <>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX as: <https://www.w3.org/ns/activitystreams#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+PREFIX apods: <http://activitypods.org/ns/core#>
+
+:Project
+  a sh:NodeShape ;
+  sh:targetClass pair:Project ;
+  sh:property [
+    sh:path pair:label ;
+    sh:name "label" ;
+    sh:description "Name of the project."@en, "Nom du projet."@fr ;
+    sh:datatype xsd:string ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:description ;
+    sh:name "description" ;
+    sh:description "A few words about the project."@en, "Quelques mots sur le projet."@fr ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:homePage ;
+    sh:name "homePage" ;
+    sh:description "Home page of the project."@en, "Page d'accueil du projet."@fr ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path pair:involves ;
+    sh:name "involves" ;
+    sh:description "The members of the project (WebIDs)."@en, "Les membres du projet (des WebID)."@fr ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path apods:conversation ;
+    sh:name "conversation" ;
+    sh:description "The collection holding the conversation about this project."@en, "La collection contenant la conversation à propos de ce projet."@fr ;
+    sh:class as:OrderedCollection ;
+    sh:maxCount 1 ;
+  ] .
