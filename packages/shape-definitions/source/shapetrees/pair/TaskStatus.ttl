@@ -1,0 +1,12 @@
+PREFIX : <>
+PREFIX st: <http://www.w3.org/ns/shapetrees#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+
+:TaskStatus
+  a st:ShapeTree ;
+  st:expectsType st:Resource ;
+  st:shape <../../shapes/pair/TaskStatus> ;
+  st:describesInstance pair:label ;
+  skos:prefLabel "Task statuses"@en, "Statuts de tâche"@fr ;
+  skos:definition "The statuses a task can have (e.g. to do, in progress, done)."@en, "Les statuts que peut avoir une tâche (par exemple à faire, en cours, fait)."@fr .

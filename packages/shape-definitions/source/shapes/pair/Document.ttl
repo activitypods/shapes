@@ -1,0 +1,30 @@
+PREFIX : <>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+
+:Document
+  a sh:NodeShape ;
+  sh:targetClass pair:Document ;
+  sh:property [
+    sh:path pair:label ;
+    sh:name "label" ;
+    sh:description "Title of the document."@en, "Titre du document."@fr ;
+    sh:datatype xsd:string ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:description ;
+    sh:name "description" ;
+    sh:description "Content of the document (Markdown)."@en, "Contenu du document (Markdown)."@fr ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:documents ;
+    sh:name "documents" ;
+    sh:description "What the document is about, e.g. a circle."@en, "Ce dont traite le document, par exemple un cercle."@fr ;
+    sh:nodeKind sh:IRI ;
+  ] .

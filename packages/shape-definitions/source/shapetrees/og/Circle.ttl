@@ -1,0 +1,12 @@
+PREFIX : <>
+PREFIX st: <http://www.w3.org/ns/shapetrees#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+
+:Circle
+  a st:ShapeTree ;
+  st:expectsType st:Resource ;
+  st:shape <../../shapes/og/Circle> ;
+  st:describesInstance pair:label ;
+  skos:prefLabel "Circles"@en, "Cercles"@fr ;
+  skos:definition "A circle of an organization, with its purpose, accountabilities and members."@en, "Un cercle d'une organisation, avec sa raison d'être, ses redevabilités et ses membres."@fr .

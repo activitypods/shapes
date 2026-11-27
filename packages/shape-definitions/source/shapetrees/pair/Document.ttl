@@ -1,0 +1,12 @@
+PREFIX : <>
+PREFIX st: <http://www.w3.org/ns/shapetrees#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+
+:Document
+  a st:ShapeTree ;
+  st:expectsType st:Resource ;
+  st:shape <../../shapes/pair/Document> ;
+  st:describesInstance pair:label ;
+  skos:prefLabel "Documents"@en, "Documents"@fr ;
+  skos:definition "A written document, such as minutes or a procedure."@en, "Un document écrit, comme un compte rendu ou une procédure."@fr .

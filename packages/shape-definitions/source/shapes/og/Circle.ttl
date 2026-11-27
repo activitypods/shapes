@@ -1,0 +1,64 @@
+PREFIX : <>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+PREFIX og: <http://virtual-assembly.org/ontologies/organigraph#>
+
+:Circle
+  a sh:NodeShape ;
+  sh:targetClass og:Circle ;
+  sh:property [
+    sh:path pair:label ;
+    sh:name "label" ;
+    sh:description "Name of the circle."@en, "Nom du cercle."@fr ;
+    sh:datatype xsd:string ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path og:purpose ;
+    sh:name "purpose" ;
+    sh:description "Purpose of the circle (Markdown)."@en, "Raison d'être du cercle (Markdown)."@fr ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path og:accountabilities ;
+    sh:name "accountabilities" ;
+    sh:description "Accountabilities of the circle (Markdown)."@en, "Redevabilités du cercle (Markdown)."@fr ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path og:domain ;
+    sh:name "domain" ;
+    sh:description "Domain on which the circle has authority."@en, "Domaine sur lequel le cercle a autorité."@fr ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:homePage ;
+    sh:name "homePage" ;
+    sh:description "Communication channels of the circle."@en, "Canaux de communication du cercle."@fr ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path pair:partOf ;
+    sh:name "partOf" ;
+    sh:description "The parent circle."@en, "Le cercle parent."@fr ;
+    sh:nodeKind sh:IRI ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path og:leadBy ;
+    sh:name "leadBy" ;
+    sh:description "The leads of the circle (WebIDs)."@en, "Les référents du cercle (des WebID)."@fr ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path pair:affiliates ;
+    sh:name "affiliates" ;
+    sh:description "The members of the circle (WebIDs)."@en, "Les membres du cercle (des WebID)."@fr ;
+    sh:nodeKind sh:IRI ;
+  ] .

@@ -4,6 +4,7 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX as: <https://www.w3.org/ns/activitystreams#>
 PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
 
 :Event
   a sh:NodeShape ;
@@ -48,4 +49,10 @@ PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
     sh:name "image" ;
     sh:description "Illustration of the event, as an as:Image or the URL of an uploaded file."@en, "Illustration de l'évènement, sous forme d'as:Image ou d'URL d'un fichier déposé."@fr ;
     sh:or ( [ sh:class as:Image ] [ sh:nodeKind sh:IRI ] ) ;
+  ] ;
+  sh:property [
+    sh:path pair:concerns ;
+    sh:name "concerns" ;
+    sh:description "What the event is about, e.g. the circle holding a meeting."@en, "Ce que concerne l'évènement, par exemple le cercle qui se réunit."@fr ;
+    sh:nodeKind sh:IRI ;
   ] .

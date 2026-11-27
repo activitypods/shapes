@@ -1,0 +1,50 @@
+PREFIX : <>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+
+:Task
+  a sh:NodeShape ;
+  sh:targetClass pair:Task ;
+  sh:property [
+    sh:path pair:label ;
+    sh:name "label" ;
+    sh:description "Title of the task."@en, "Titre de la tâche."@fr ;
+    sh:datatype xsd:string ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:description ;
+    sh:name "description" ;
+    sh:description "Description of the task (Markdown)."@en, "Description de la tâche (Markdown)."@fr ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:documents ;
+    sh:name "documents" ;
+    sh:description "What the task is about, e.g. a circle."@en, "Ce dont relève la tâche, par exemple un cercle."@fr ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path pair:hasStatus ;
+    sh:name "hasStatus" ;
+    sh:description "Status of the task (pair:TaskStatus)."@en, "Statut de la tâche (pair:TaskStatus)."@fr ;
+    sh:nodeKind sh:IRI ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:assignedTo ;
+    sh:name "assignedTo" ;
+    sh:description "The people in charge of the task (WebIDs)."@en, "Les personnes en charge de la tâche (des WebID)."@fr ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path pair:dueDate ;
+    sh:name "dueDate" ;
+    sh:description "When the task must be done."@en, "Date d'échéance de la tâche."@fr ;
+    sh:or ( [ sh:datatype xsd:date ] [ sh:datatype xsd:dateTime ] ) ;
+    sh:maxCount 1 ;
+  ] .

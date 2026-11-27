@@ -1,0 +1,12 @@
+PREFIX : <>
+PREFIX st: <http://www.w3.org/ns/shapetrees#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+
+:Task
+  a st:ShapeTree ;
+  st:expectsType st:Resource ;
+  st:shape <../../shapes/pair/Task> ;
+  st:describesInstance pair:label ;
+  skos:prefLabel "Tasks"@en, "Tâches"@fr ;
+  skos:definition "A task, with a status, a due date and the people in charge."@en, "Une tâche, avec un statut, une échéance et les personnes en charge."@fr .
