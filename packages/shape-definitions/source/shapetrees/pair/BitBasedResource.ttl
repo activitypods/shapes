@@ -1,0 +1,10 @@
+PREFIX : <>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX st: <http://www.w3.org/ns/shapetrees#>
+
+:BitBasedResource
+  a st:ShapeTree ;
+  st:expectsType st:Resource ;
+  st:shape <../../shapes/pair/BitBasedResource> ;
+  skos:prefLabel "Bit Based Resource"@en, "Ressources numériques"@fr ;
+  skos:definition "Bit Based Resource"@en, "Ressources numériques"@fr .
