@@ -1,0 +1,43 @@
+PREFIX : <>
+PREFIX pair: <http://virtual-assembly.org/ontologies/pair#>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:BitBasedResource
+  a sh:NodeShape ;
+  sh:targetClass pair:BitBasedResource ;
+  sh:property [
+    sh:path pair:hasSubjectType ;
+    sh:name "hasSubjectType" ;
+    sh:description "link to an URI that represent the type of the resource" ;
+    sh:datatype xsd:anyURI ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:comment ;
+    sh:name "comment" ;
+    sh:description "comment" ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:description ;
+    sh:name "description" ;
+    sh:description "description" ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:label ;
+    sh:name "label" ;
+    sh:description "label" ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path pair:offeredBy ;
+    sh:name "offeredBy" ;
+    sh:description "Link to a URI of a project or an organization that offer this resource" ;
+    sh:datatype xsd:anyURI ;
+    sh:maxCount 1 ;
+  ] .
