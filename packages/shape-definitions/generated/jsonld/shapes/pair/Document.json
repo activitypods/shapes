@@ -1,0 +1,142 @@
+[
+  {
+    "@id": "Document",
+    "@type": [
+      "http://www.w3.org/ns/shacl#NodeShape"
+    ],
+    "http://www.w3.org/ns/shacl#targetClass": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#Document"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_15_0",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Title of the document.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Titre du document.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#minCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Document",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_15_0"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_15_1",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#description"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "description"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Content of the document (Markdown).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Contenu du document (Markdown).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Document",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_15_1"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_15_2",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#documents"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "documents"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "What the document is about, e.g. a circle.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Ce dont traite le document, par exemple un cercle.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Document",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_15_2"
+      }
+    ]
+  }
+]

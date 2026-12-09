@@ -1,0 +1,2 @@
+const turtleShape = "PREFIX : <>\nPREFIX st: <http://www.w3.org/ns/shapetrees#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX pair: <http://virtual-assembly.org/ontologies/pair#>\n\n:Task\n  a st:ShapeTree ;\n  st:expectsType st:Resource ;\n  st:shape <../../shapes/pair/Task> ;\n  st:describesInstance pair:label ;\n  skos:prefLabel \"Tasks\"@en, \"Tâches\"@fr ;\n  skos:definition \"A task, with a status, a due date and the people in charge.\"@en, \"Une tâche, avec un statut, une échéance et les personnes en charge.\"@fr .\n";
+export default turtleShape;

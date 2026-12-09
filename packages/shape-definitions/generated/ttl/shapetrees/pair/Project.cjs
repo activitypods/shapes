@@ -1,0 +1,2 @@
+const turtleShape = "PREFIX : <>\nPREFIX st: <http://www.w3.org/ns/shapetrees#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX pair: <http://virtual-assembly.org/ontologies/pair#>\n\n:Project\n  a st:ShapeTree ;\n  st:expectsType st:Resource ;\n  st:shape <../../shapes/pair/Project> ;\n  st:describesInstance pair:label ;\n  skos:prefLabel \"Project\"@en, \"Projet\"@fr ;\n  skos:definition \"A project carried out by a group of people.\"@en, \"Un projet mené par un groupe de personnes.\"@fr .\n";
+module.exports = turtleShape;

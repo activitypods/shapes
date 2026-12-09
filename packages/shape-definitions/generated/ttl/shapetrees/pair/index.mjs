@@ -1,2 +1,10 @@
+export { default as Document } from './Document.mjs';
 export { default as ExperienceAssociation } from './ExperienceAssociation.mjs';
+export { default as Project } from './Project.mjs';
+export { default as Task } from './Task.mjs';
+export { default as TaskStatus } from './TaskStatus.mjs';
+export * from './Document.mjs';
 export * from './ExperienceAssociation.mjs';
+export * from './Project.mjs';
+export * from './Task.mjs';
+export * from './TaskStatus.mjs';

@@ -1,0 +1,316 @@
+[
+  {
+    "@id": "Task",
+    "@type": [
+      "http://www.w3.org/ns/shacl#NodeShape"
+    ],
+    "http://www.w3.org/ns/shacl#targetClass": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#Task"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_0",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Title of the task.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Titre de la tâche.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#minCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Task",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_18_0"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_1",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#description"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "description"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Description of the task (Markdown).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Description de la tâche (Markdown).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Task",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_18_1"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_2",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#documents"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "documents"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "What the task is about, e.g. a circle.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Ce dont relève la tâche, par exemple un cercle.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Task",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_18_2"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_3",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#hasStatus"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "hasStatus"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Status of the task (pair:TaskStatus).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Statut de la tâche (pair:TaskStatus).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Task",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_18_3"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_4",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#assignedTo"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "assignedTo"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "The people in charge of the task (WebIDs).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Les personnes en charge de la tâche (des WebID).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Task",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_18_4"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_5",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#dueDate"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "dueDate"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "When the task must be done.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Date d'échéance de la tâche.",
+        "@language": "fr"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_6",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+      {
+        "@id": "_:df_18_7"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_7",
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_6",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+      {
+        "@id": "_:df_18_8"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_8",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+      {
+        "@id": "_:df_18_9"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_9",
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_8",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_18_5",
+    "http://www.w3.org/ns/shacl#or": [
+      {
+        "@id": "_:df_18_6"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Task",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_18_5"
+      }
+    ]
+  }
+]

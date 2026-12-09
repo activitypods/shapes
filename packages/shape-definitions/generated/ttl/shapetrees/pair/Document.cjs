@@ -1,0 +1,2 @@
+const turtleShape = "PREFIX : <>\nPREFIX st: <http://www.w3.org/ns/shapetrees#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX pair: <http://virtual-assembly.org/ontologies/pair#>\n\n:Document\n  a st:ShapeTree ;\n  st:expectsType st:Resource ;\n  st:shape <../../shapes/pair/Document> ;\n  st:describesInstance pair:label ;\n  skos:prefLabel \"Documents\"@en, \"Documents\"@fr ;\n  skos:definition \"A written document, such as minutes or a procedure.\"@en, \"Un document écrit, comme un compte rendu ou une procédure.\"@fr .\n";
+module.exports = turtleShape;

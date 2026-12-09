@@ -1,0 +1,222 @@
+[
+  {
+    "@id": "Project",
+    "@type": [
+      "http://www.w3.org/ns/shacl#NodeShape"
+    ],
+    "http://www.w3.org/ns/shacl#targetClass": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#Project"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_17_0",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Name of the project.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Nom du projet.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#minCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Project",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_17_0"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_17_1",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#description"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "description"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "A few words about the project.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Quelques mots sur le projet.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Project",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_17_1"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_17_2",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#homePage"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "homePage"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Home page of the project.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Page d'accueil du projet.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Project",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_17_2"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_17_3",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#involves"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "involves"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "The members of the project (WebIDs).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Les membres du projet (des WebID).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Project",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_17_3"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_17_4",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://activitypods.org/ns/core#conversation"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "conversation"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "The collection holding the conversation about this project.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "La collection contenant la conversation à propos de ce projet.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#class": [
+      {
+        "@id": "https://www.w3.org/ns/activitystreams#OrderedCollection"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Project",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_17_4"
+      }
+    ]
+  }
+]

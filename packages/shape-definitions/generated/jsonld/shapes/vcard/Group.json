@@ -11,7 +11,7 @@
     ]
   },
   {
-    "@id": "_:df_15_0",
+    "@id": "_:df_21_0",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#label"
@@ -49,12 +49,12 @@
     "@id": "Group",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_15_0"
+        "@id": "_:df_21_0"
       }
     ]
   },
   {
-    "@id": "_:df_15_1",
+    "@id": "_:df_21_1",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#hasMember"
@@ -86,7 +86,7 @@
     "@id": "Group",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_15_1"
+        "@id": "_:df_21_1"
       }
     ]
   }

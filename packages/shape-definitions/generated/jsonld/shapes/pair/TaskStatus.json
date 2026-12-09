@@ -1,0 +1,107 @@
+[
+  {
+    "@id": "TaskStatus",
+    "@type": [
+      "http://www.w3.org/ns/shacl#NodeShape"
+    ],
+    "http://www.w3.org/ns/shacl#targetClass": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#TaskStatus"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_19_0",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Name of the status.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Nom du statut.",
+        "@language": "fr"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_19_1",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+      {
+        "@id": "_:df_19_2"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_19_2",
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_19_1",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+      {
+        "@id": "_:df_19_3"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_19_3",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+      {
+        "@id": "_:df_19_4"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_19_4",
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_19_3",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+      {
+        "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_19_0",
+    "http://www.w3.org/ns/shacl#or": [
+      {
+        "@id": "_:df_19_1"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#minCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "TaskStatus",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_19_0"
+      }
+    ]
+  }
+]

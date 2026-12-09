@@ -3,6 +3,7 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX as: <https://www.w3.org/ns/activitystreams#>
 PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
 :Profile
   a sh:NodeShape ;
@@ -12,6 +13,13 @@ PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
     sh:name "describes" ;
     sh:description "The WebID this profile describes."@en, "Le WebID que ce profil décrit."@fr ;
     sh:nodeKind sh:IRI ;
+    sh:maxCount 1 ;
+  ] ;
+  sh:property [
+    sh:path skos:prefLabel ;
+    sh:name "prefLabel" ;
+    sh:description "Name of the profile, only seen by its owner, to tell their profiles apart."@en, "Nom du profil, vu seulement par son propriétaire, pour distinguer ses profils."@fr ;
+    sh:datatype xsd:string ;
     sh:maxCount 1 ;
   ] ;
   sh:property [

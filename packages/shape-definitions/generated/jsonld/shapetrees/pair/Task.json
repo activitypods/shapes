@@ -1,0 +1,45 @@
+[
+  {
+    "@id": "Task",
+    "@type": [
+      "http://www.w3.org/ns/shapetrees#ShapeTree"
+    ],
+    "http://www.w3.org/ns/shapetrees#expectsType": [
+      {
+        "@id": "http://www.w3.org/ns/shapetrees#Resource"
+      }
+    ],
+    "http://www.w3.org/ns/shapetrees#shape": [
+      {
+        "@id": "/shapes/pair/Task"
+      }
+    ],
+    "http://www.w3.org/ns/shapetrees#describesInstance": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#label"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@value": "Tasks",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Tâches",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A task, with a status, a due date and the people in charge.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Une tâche, avec un statut, une échéance et les personnes en charge.",
+        "@language": "fr"
+      }
+    ]
+  }
+]

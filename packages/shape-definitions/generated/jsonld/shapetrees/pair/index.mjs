@@ -1,2 +1,10 @@
+export { default as Document } from './Document.json';
 export { default as ExperienceAssociation } from './ExperienceAssociation.json';
+export { default as Project } from './Project.json';
+export { default as Task } from './Task.json';
+export { default as TaskStatus } from './TaskStatus.json';
+export * from './Document.json';
 export * from './ExperienceAssociation.json';
+export * from './Project.json';
+export * from './Task.json';
+export * from './TaskStatus.json';

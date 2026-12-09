@@ -57,6 +57,49 @@
     "@id": "_:df_8_1",
     "http://www.w3.org/ns/shacl#path": [
       {
+        "@id": "http://www.w3.org/2004/02/skos/core#prefLabel"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "prefLabel"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Name of the profile, only seen by its owner, to tell their profiles apart.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Nom du profil, vu seulement par son propriétaire, pour distinguer ses profils.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Profile",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_8_1"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_8_2",
+    "http://www.w3.org/ns/shacl#path": [
+      {
         "@id": "http://www.w3.org/2006/vcard/ns#given-name"
       }
     ],
@@ -92,12 +135,12 @@
     "@id": "Profile",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_1"
+        "@id": "_:df_8_2"
       }
     ]
   },
   {
-    "@id": "_:df_8_2",
+    "@id": "_:df_8_3",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#family-name"
@@ -135,12 +178,12 @@
     "@id": "Profile",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_2"
+        "@id": "_:df_8_3"
       }
     ]
   },
   {
-    "@id": "_:df_8_3",
+    "@id": "_:df_8_4",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#fn"
@@ -178,12 +221,12 @@
     "@id": "Profile",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_3"
+        "@id": "_:df_8_4"
       }
     ]
   },
   {
-    "@id": "_:df_8_4",
+    "@id": "_:df_8_5",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#note"
@@ -221,12 +264,12 @@
     "@id": "Profile",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_4"
+        "@id": "_:df_8_5"
       }
     ]
   },
   {
-    "@id": "_:df_8_5",
+    "@id": "_:df_8_6",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#photo"
@@ -264,12 +307,12 @@
     "@id": "Profile",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_5"
+        "@id": "_:df_8_6"
       }
     ]
   },
   {
-    "@id": "_:df_8_6",
+    "@id": "_:df_8_7",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#hasAddress"
@@ -307,12 +350,12 @@
     "@id": "Profile",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_6"
+        "@id": "_:df_8_7"
       }
     ]
   },
   {
-    "@id": "_:df_8_7",
+    "@id": "_:df_8_8",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#hasGeo"
@@ -350,7 +393,7 @@
     "@id": "Profile",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_7"
+        "@id": "_:df_8_8"
       }
     ]
   },
@@ -361,7 +404,7 @@
     ]
   },
   {
-    "@id": "_:df_8_8",
+    "@id": "_:df_8_9",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#latitude"
@@ -388,12 +431,12 @@
     "@id": "HomeGeo",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_8"
+        "@id": "_:df_8_9"
       }
     ]
   },
   {
-    "@id": "_:df_8_9",
+    "@id": "_:df_8_10",
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/2006/vcard/ns#longitude"
@@ -420,7 +463,7 @@
     "@id": "HomeGeo",
     "http://www.w3.org/ns/shacl#property": [
       {
-        "@id": "_:df_8_9"
+        "@id": "_:df_8_10"
       }
     ]
   }

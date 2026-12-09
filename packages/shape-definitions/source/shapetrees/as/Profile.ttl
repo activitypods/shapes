@@ -8,6 +8,6 @@ PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
   a st:ShapeTree ;
   st:expectsType st:Resource ;
   st:shape <../../shapes/as/Profile> ;
-  st:describesInstance vcard:given-name ;
+  st:describesInstance skos:prefLabel ;
   skos:prefLabel "Profiles"@en, "Profils"@fr ;
-  skos:definition "The public profile of a user: name, picture, short bio. Every Pod holds one."@en, "Le profil public d'un utilisateur : nom, photo, courte présentation. Chaque Pod en contient un."@fr .
+  skos:definition "A profile of a user: name, picture, short bio. A user may have several, to choose what to show to each contact, group or app. The cached profiles of contacts are kept here too."@en, "Un profil d'un utilisateur : nom, photo, courte présentation. Un utilisateur peut en avoir plusieurs, pour choisir ce qu'il montre à chaque contact, groupe ou application. Les profils des contacts y sont aussi gardés en cache."@fr .

@@ -1,0 +1,45 @@
+[
+  {
+    "@id": "Document",
+    "@type": [
+      "http://www.w3.org/ns/shapetrees#ShapeTree"
+    ],
+    "http://www.w3.org/ns/shapetrees#expectsType": [
+      {
+        "@id": "http://www.w3.org/ns/shapetrees#Resource"
+      }
+    ],
+    "http://www.w3.org/ns/shapetrees#shape": [
+      {
+        "@id": "/shapes/pair/Document"
+      }
+    ],
+    "http://www.w3.org/ns/shapetrees#describesInstance": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#label"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@value": "Documents",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Documents",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A written document, such as minutes or a procedure.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Un document écrit, comme un compte rendu ou une procédure.",
+        "@language": "fr"
+      }
+    ]
+  }
+]

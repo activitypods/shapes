@@ -489,5 +489,42 @@
         "@id": "_:df_5_19"
       }
     ]
+  },
+  {
+    "@id": "_:df_5_24",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#concerns"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "concerns"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "What the event is about, e.g. the circle holding a meeting.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Ce que concerne l'évènement, par exemple le cercle qui se réunit.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Event",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_5_24"
+      }
+    ]
   }
 ]

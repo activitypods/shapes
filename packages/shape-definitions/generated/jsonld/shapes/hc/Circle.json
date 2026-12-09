@@ -1,0 +1,345 @@
+[
+  {
+    "@id": "Circle",
+    "@type": [
+      "http://www.w3.org/ns/shacl#NodeShape"
+    ],
+    "http://www.w3.org/ns/shacl#targetClass": [
+      {
+        "@id": "https://reconnexion.coop/ns/holacracy#Circle"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_11_0",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "label"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Name of the circle.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Nom du cercle.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#minCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Circle",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_11_0"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_11_1",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "https://reconnexion.coop/ns/holacracy#purpose"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "purpose"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Purpose of the circle (Markdown).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Raison d'être du cercle (Markdown).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Circle",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_11_1"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_11_2",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "https://reconnexion.coop/ns/holacracy#accountabilities"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "accountabilities"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Accountabilities of the circle (Markdown).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Redevabilités du cercle (Markdown).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Circle",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_11_2"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_11_3",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "https://reconnexion.coop/ns/holacracy#domain"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "domain"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Domain on which the circle has authority.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Domaine sur lequel le cercle a autorité.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#datatype": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Circle",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_11_3"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_11_4",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#homePage"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "homePage"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "Communication channels of the circle.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Canaux de communication du cercle.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Circle",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_11_4"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_11_5",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#partOf"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "partOf"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "The parent circle.",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Le cercle parent.",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#maxCount": [
+      {
+        "@value": "1",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  {
+    "@id": "Circle",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_11_5"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_11_6",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "https://reconnexion.coop/ns/holacracy#leadBy"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "leadBy"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "The leads of the circle (WebIDs).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Les référents du cercle (des WebID).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Circle",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_11_6"
+      }
+    ]
+  },
+  {
+    "@id": "_:df_11_7",
+    "http://www.w3.org/ns/shacl#path": [
+      {
+        "@id": "http://virtual-assembly.org/ontologies/pair#affiliates"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#name": [
+      {
+        "@value": "affiliates"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#description": [
+      {
+        "@value": "The members of the circle (WebIDs).",
+        "@language": "en"
+      }
+      ,
+      {
+        "@value": "Les membres du cercle (des WebID).",
+        "@language": "fr"
+      }
+    ],
+    "http://www.w3.org/ns/shacl#nodeKind": [
+      {
+        "@id": "http://www.w3.org/ns/shacl#IRI"
+      }
+    ]
+  },
+  {
+    "@id": "Circle",
+    "http://www.w3.org/ns/shacl#property": [
+      {
+        "@id": "_:df_11_7"
+      }
+    ]
+  }
+]

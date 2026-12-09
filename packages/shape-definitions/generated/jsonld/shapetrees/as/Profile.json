@@ -16,7 +16,7 @@
     ],
     "http://www.w3.org/ns/shapetrees#describesInstance": [
       {
-        "@id": "http://www.w3.org/2006/vcard/ns#given-name"
+        "@id": "http://www.w3.org/2004/02/skos/core#prefLabel"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
@@ -32,12 +32,12 @@
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
-        "@value": "The public profile of a user: name, picture, short bio. Every Pod holds one.",
+        "@value": "A profile of a user: name, picture, short bio. A user may have several, to choose what to show to each contact, group or app. The cached profiles of contacts are kept here too.",
         "@language": "en"
       }
       ,
       {
-        "@value": "Le profil public d'un utilisateur : nom, photo, courte présentation. Chaque Pod en contient un.",
+        "@value": "Un profil d'un utilisateur : nom, photo, courte présentation. Un utilisateur peut en avoir plusieurs, pour choisir ce qu'il montre à chaque contact, groupe ou application. Les profils des contacts y sont aussi gardés en cache.",
         "@language": "fr"
       }
     ]
